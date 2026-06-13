@@ -1,0 +1,11 @@
+{
+  "name": "cre-dashboards",
+  "version": "0.1.0",
+  "description": "CRE data visualization — NOI waterfalls, rent roll charts, cash flow dashboards, IRR sensitivity tables for commercial real estate.",
+  "author": {
+    "name": "Soapbox",
+    "url": "https://soapbox.build"
+  },
+  "homepage": "https://github.com/soapboxbuild/cre-dashboards",
+  "license": "Apache-2.0"
+}
