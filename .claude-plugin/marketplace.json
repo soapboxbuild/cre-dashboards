@@ -1,0 +1,12 @@
+{
+  "name": "cre-dashboards-plugins",
+  "owner": { "name": "Soapbox", "url": "https://soapbox.build" },
+  "plugins": [
+    {
+      "name": "cre-dashboards",
+      "source": { "source": "github", "repo": "soapboxbuild/cre-dashboards" },
+      "description": "Rich HTML artifacts for CRE data visualization — NOI waterfalls, rent roll charts, cash flow timelines, IRR sensitivity tables, and portfolio dashboards.",
+      "version": "0.1.0"
+    }
+  ]
+}
